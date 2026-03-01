@@ -24,7 +24,7 @@
 
 - 🤖 Building AI Projects (Plant Disease Detection, Resume Analyzer)
 - 📊 Learning Advanced Machine Learning & Deep Learning
-- 💻 Practicing DSA in C++
+- 💻 Practicing DSA in JAVA
 - 🌐 Developing Full Stack Applications
 - 🏆 Participating in Hackathons (Team: Glitch)
 
@@ -47,14 +47,6 @@
 
 ---
 
-## 📈 GitHub Stats
-
-![Asif's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
-
----
-
 ## 🏅 Achievements
 
 - 🏆 Hackathon Participant (Team Glitch)
@@ -65,8 +57,8 @@
 
 ## 📬 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](YOUR_LINK)
-[![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](asif-hussain-tahiri-77736b2b5)
+[![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)](https://github.com/asif922)
 
 ---
 
